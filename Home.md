@@ -1,12 +1,10 @@
 Welcome to the duckels_4x wiki!
 
 Turn Loop
+
 1 Build
-
 1 Move
-
 1 Resolve Combat
-
 1 Scavenge
 
 Game Entities
@@ -18,6 +16,7 @@ Game Entities
 * Materials
 
 Units
+
 1 ID
 1 NAME
 1 FACTION
@@ -29,6 +28,7 @@ Units
 1 ITEM_LIST
 
 Buildings
+
 1 ID
 1 NAME
 1 FACTION
@@ -37,6 +37,7 @@ Buildings
 1 ITEM_LIST
 
 Items
+
 1 ID
 1 NAME
 1 OWNER ID
@@ -44,12 +45,14 @@ Items
 1 EFFECT
 
 Skills
+
 1 ID
 1 NAME
 1 REQUIRED_SKILLS
 1 EFFECT
 
 Effects
+
 1 ID
 1 NAME
 1 MODIFIED_ATTRIBUTE
