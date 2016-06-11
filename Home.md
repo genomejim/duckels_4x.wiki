@@ -2,12 +2,13 @@ Welcome to the duckels_4x wiki!
 
 Turn Loop
 
-1 Build
-1 Move
-1 Resolve Combat
-1 Scavenge
+1. Build
+1. Move
+1. Resolve Combat
+1. Scavenge
 
 Game Entities
+
 * Units
 * Buildings
 * Items
