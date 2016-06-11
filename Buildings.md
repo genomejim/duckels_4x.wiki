@@ -1,0 +1,9 @@
+Buildings
+1. ID
+1. NAME
+1. FACTION
+1. REQUIRED_SKILLS
+1. EFFECT
+1. ITEM_LIST
+
+
