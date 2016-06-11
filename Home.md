@@ -9,15 +9,14 @@ Turn Loop
 
 Game Entities
 
-* Units
-* Buildings
-* Items
-* Skills
-* Effects
-* Materials
+* [Units](https://github.com/genomejim/duckels_4x/wiki/Units)
+* [Buildings](https://github.com/genomejim/duckels_4x/wiki/Buildings)
+* [Items](https://github.com/genomejim/duckels_4x/wiki/Items)
+* [Skills](https://github.com/genomejim/duckels_4x/wiki/Skills)
+* [Effects](https://github.com/genomejim/duckels_4x/wiki/Effects)
+* [Materials](https://github.com/genomejim/duckels_4x/wiki/Materials)
 
 Units
-
 1. ID
 1. NAME
 1. FACTION
@@ -29,7 +28,6 @@ Units
 1. ITEM_LIST
 
 Buildings
-
 1. ID
 1. NAME
 1. FACTION
@@ -38,7 +36,6 @@ Buildings
 1. ITEM_LIST
 
 Items
-
 1. ID
 1. NAME
 1. OWNER ID
@@ -46,14 +43,12 @@ Items
 1. EFFECT
 
 Skills
-
 1. ID
 1. NAME
 1. REQUIRED_SKILLS
 1. EFFECT
 
 Effects
-
 1. ID
 1. NAME
 1. MODIFIED_ATTRIBUTE
