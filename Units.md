@@ -9,3 +9,7 @@ Units
 1. EFFECTS_LIST
 1. SKILL_LIST
 1. ITEM_LIST
+
+example unit (effect and skill lists PROBABLY just have ID's in them - strings shown for flavor)
+
+1, 'Hunter Rose', PLAYER, 10, 3, '20,15', 'Hungry, Irradiated', 'Leaping, Fencer', '10, 454, 900'
