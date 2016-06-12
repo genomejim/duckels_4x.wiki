@@ -36,6 +36,7 @@ Buildings
 1. REQUIRED_SKILLS
 1. EFFECT
 1. ITEM_LIST
+1. REQUIRED_MATERIALS
 
 Items
 
@@ -58,4 +59,10 @@ Effects
 1. NAME
 1. MODIFIED_ATTRIBUTE
 1. VALUE
+
+Materials
+
+1. ID 
+1. NAME 
+1. VALUE 
 
