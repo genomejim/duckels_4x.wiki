@@ -1,6 +1,4 @@
-ID
-
-NAME
-
-VALUE
+1. ID
+1. NAME
+1. VALUE
 
