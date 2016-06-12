@@ -1,1 +1,3 @@
-BOO
+ID
+NAME
+EFFECT
