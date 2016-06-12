@@ -2,5 +2,5 @@ ID
 
 NAME
 
-EFFECT
+VALUE
 
