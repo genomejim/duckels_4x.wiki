@@ -27,6 +27,7 @@ Units
 1. EFFECTS_LIST
 1. SKILL_LIST
 1. ITEM_LIST
+1. MATERIAL_LIST
 
 Buildings
 
@@ -64,5 +65,5 @@ Materials
 
 1. ID 
 1. NAME 
-1. VALUE 
+1. QUANTITY 
 
