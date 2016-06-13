@@ -7,4 +7,4 @@ Items
 1. EFFECT
 1. SUBGROUP
 
-f1, Protein Bar, ???? huh?,  NOSKILLNEEDED, Provides 1 food point, food
+f1, Protein Bar, ???? huh?,  NA, Provides 1 food point, food
