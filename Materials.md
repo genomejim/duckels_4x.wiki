@@ -1,4 +1,4 @@
 1. ID
 1. NAME
-1. QUNATITY
+1. QUANTITY
 
