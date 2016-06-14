@@ -15,6 +15,7 @@ Game Entities
 * [Skills](https://github.com/genomejim/duckels_4x/wiki/Skills)
 * [Effects](https://github.com/genomejim/duckels_4x/wiki/Effects)
 * [Materials](https://github.com/genomejim/duckels_4x/wiki/Materials)
+* [MapTiles](https://github.com/genomejim/duckels_4x/wiki/MapTiles)
 
 Units
 
@@ -67,3 +68,10 @@ Materials
 1. NAME 
 1. QUANTITY 
 
+Map Tiles
+
+1. ID 
+1. NAME 
+1. X_POS
+1. Y_POS
+1. TERRAIN_TYPE
