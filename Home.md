@@ -8,6 +8,7 @@ Turn Loop
 1. Scavenge
 
 Game Entities
+If we use UUIDs for all the IDs then we can avoid accidental duplications
 
 * [Units](https://github.com/genomejim/duckels_4x/wiki/Units)
 * [Buildings](https://github.com/genomejim/duckels_4x/wiki/Buildings)
