@@ -16,4 +16,4 @@ example unit (effect and skill lists PROBABLY just have ID's in them - strings s
 
 1, 'Hunter Rose', PLAYER, 10, 3, '20,15', 'Hungry, Alert', 'Leaping, Fencer', '10, 454, 900' (removed irradiated as unsure of reason for the end just yet)
 
-2, 'Maggie Murgatroid', UNDECIDED, 8, 3, '25, 32', 'Exhausted, Feverish', 'Survival, Construction'  'w12, a02, u12, f111, f33, l15, e222'
+2, 'Maggie Murgatroid', UNDECIDED, 8, 3, '25, 32', 'Exhausted, Feverish', 'Survival, Construction'  'w12, a02, u12, f111, f33, l15'
