@@ -12,10 +12,10 @@ f1, Protein Bar, ???? huh?, NA, Provides 1 food point, Foods, 8 oz
 
 l1, Water Bottle, ???? huh?, NA, Provides 1 liquid point, Liquids, 16 oz
 
-w1, Wooden Baseball Bat, ???? huh?, Melee 1 or some other skill or attribute, Blunt Damage and/or low environment damage, Weapons, 5 lbs
+w1, Wooden Baseball Bat, ???? huh?, Melee 1 or some other skill or attribute, 'Blunt Damage, Structural Damage', Weapons, 5 lbs
 
-a1, Leather Jacket, ????huh?, NA, 1 point armor and 1 point warmth, Armor/Clothing, 8 lbs
+a1, Leather Jacket, ????huh?, NA, '1 point armor, 1 point warmth', Armor/Clothing, 8 lbs
 
-u1, Road Flare, ???, NA, Heat and/or light, Usable Item, 1 lb
+u1, Road Flare, ???, NA, 'Heat, Light', Usable Item, 1 lb
 
 
