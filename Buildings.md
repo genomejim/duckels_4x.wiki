@@ -8,6 +8,6 @@ Buildings
 1. ITEM_LIST 
 
 
-b1, GARAGE, PLAYER, 'Mechanic 1 (for using building), Construction 2 (along with mechanic 2 to build building)', 'Upgrade Vehicle (at mechanic 3), Repair Vehicle (mech 2), Maintain Vehicle (Mech 1)', 'i230, (Ratchet Set) i12, (Toolbox) u47, (Oil), u12, (Diesel Fuel)'
+b1, GARAGE, PLAYER, 'Mechanic, 'Upgrade Vehicle (at mechanic 3), Repair Vehicle (mech 2), Maintain Vehicle (Mech 1)', 'i230 (Ratchet Set), i12 (Toolbox), u47 (Oil), u12 (Diesel Fuel)'
 
 
